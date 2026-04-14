@@ -41,7 +41,7 @@
 </head>
 
 <body>
-      @include('sweetalert::alert')
+    @include('sweetalert::alert')
 
     <main>
         <div class="container">
@@ -104,7 +104,9 @@
                                         </div>
 
                                     </form>
-
+                                    <div class="mt-2">
+                                        <a href="{{ route('goo.gle-auth') }}" class="btn btn-danger w-100">Login with Google</a>
+                                    </div>
                                 </div>
                             </div>
 

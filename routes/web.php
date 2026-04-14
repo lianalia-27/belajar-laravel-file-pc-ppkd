@@ -5,6 +5,7 @@
 //delete = menghapus data
 
 
+use App\Http\Controllers\LoginController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('navbar', function () {
@@ -89,3 +90,6 @@ Route::get('/dashboard', [\App\Http\Controllers\DashboardController::class, 'ind
 // Route::get('/login', function() {
 //     return view('nama-view');
 // });
+
+Route::get('auth/google', [LoginController::class, 'redirect'])->name('google-auth');
+Route::get('auth/google/callback-url', [LoginController::class, 'callbackGoogle']);

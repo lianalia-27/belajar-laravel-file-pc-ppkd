@@ -44,7 +44,7 @@ class PesertaPelatihanController extends Controller
             'aktivitas_saat_ini' => 'required',
         ]);
 
-        
+
         \App\Models\PesertaPelatihan::create($request->all());
 
         return redirect()->route('pesertapelatihan.index');
@@ -89,10 +89,9 @@ class PesertaPelatihanController extends Controller
             'aktivitas_saat_ini' => 'required',
         ]);
 
-         \App\Models\PesertaPelatihan::find($id)->update($data);
+        \App\Models\PesertaPelatihan::find($id)->update($data);
 
         return redirect()->route('pesertapelatihan.index');
-
     }
 
 
